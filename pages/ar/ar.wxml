@@ -1,0 +1,15 @@
+<view class="page">
+  <view class="ar-card card">
+    <view class="section-title">AR 入口预留</view>
+    <view class="section-desc">这里将接入 AR 插件。</view>
+    <view class="section-desc" wx:if="{{point}}">当前点位：{{point.title}}</view>
+    <view class="tips">TODO：后续可在这里接入 AR 插件、识别图、角色跟随或点位特效。</view>
+  </view>
+
+  <view class="ar-placeholder card">
+    <image class="ar-image" src="/assets/elf.png" mode="aspectFit"></image>
+    <view class="placeholder-text">AR 页面结构已预留，先保持最小可运行版本。</view>
+  </view>
+
+  <button class="ghost-btn" hover-class="btn-hover" bindtap="backToMap">返回地图页</button>
+</view>

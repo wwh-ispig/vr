@@ -1,0 +1,30 @@
+<view class="page" wx:if="{{point}}">
+  <view class="story-header card">
+    <view class="story-topline">
+      <view class="story-badge">{{point.shortTitle}}</view>
+      <view class="story-progress">进度 {{progress.percent}}%</view>
+    </view>
+    <view class="story-title">{{point.title}}</view>
+    <view class="story-step">当前剧情 {{storyIndex + 1}} / {{point.story.length}}</view>
+  </view>
+
+  <view class="elf-panel card">
+    <image class="elf-image" src="{{point.coverImage}}" mode="aspectFit"></image>
+    <view class="elf-name">{{point.elfName}}</view>
+    <view class="elf-note">小精灵会在每个点位陪你把剧情一步步看完。</view>
+  </view>
+
+  <view class="story-panel card">
+    <view class="section-title">剧情内容</view>
+    <view class="story-text">{{currentText}}</view>
+  </view>
+
+  <view class="action-group">
+    <button class="primary-btn" hover-class="btn-hover" bindtap="nextSentence" wx:if="{{!isFinished}}">
+      {{storyIndex + 1 < point.story.length ? '下一句 / 继续' : '读完这段剧情'}}
+    </button>
+    <button class="secondary-btn" hover-class="btn-hover" bindtap="finishPoint" wx:if="{{isFinished}}">完成本点位</button>
+    <button class="ghost-btn" hover-class="btn-hover" bindtap="goArPage">进入 AR 预留页</button>
+    <button class="ghost-btn" hover-class="btn-hover" bindtap="goMap">返回地图页</button>
+  </view>
+</view>

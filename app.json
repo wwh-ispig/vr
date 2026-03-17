@@ -1,0 +1,17 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/map/map",
+    "pages/story/story",
+    "pages/ar/ar"
+  ],
+  "window": {
+    "navigationBarTitleText": "街区剧情导览",
+    "navigationBarBackgroundColor": "#f8f4ea",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f6efe1",
+    "backgroundTextStyle": "light"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

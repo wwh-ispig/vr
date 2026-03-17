@@ -1,0 +1,27 @@
+.ar-card {
+  padding: 28rpx;
+}
+
+.ar-placeholder {
+  margin-top: 28rpx;
+  padding: 40rpx 28rpx;
+  text-align: center;
+}
+
+.ar-image {
+  width: 220rpx;
+  height: 220rpx;
+  border-radius: 28rpx;
+  background: #f4e8d6;
+}
+
+.placeholder-text {
+  margin-top: 20rpx;
+  font-size: 28rpx;
+  line-height: 1.7;
+  color: #5f5345;
+}
+
+.ghost-btn {
+  margin-top: 28rpx;
+}

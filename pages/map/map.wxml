@@ -1,0 +1,74 @@
+<view class="page map-page">
+  <view class="map-hero card">
+    <view class="map-hero-top">
+      <view>
+        <view class="map-eyebrow">BLOCK ROUTE MAP</view>
+        <view class="map-title">街区剧情地图</view>
+        <view class="map-subtitle">点击已解锁点位继续剧情，未解锁点位会提示你先完成前序任务。</view>
+      </view>
+      <view class="map-percent">
+        <view class="map-percent-value">{{progress.percent}}%</view>
+        <view class="map-percent-label">已探索</view>
+      </view>
+    </view>
+
+    <view class="map-summary">
+      <view class="map-summary-item">
+        <view class="map-summary-label">完成点位</view>
+        <view class="map-summary-value">{{progress.completedIds.length}} / 8</view>
+      </view>
+      <view class="map-summary-item">
+        <view class="map-summary-label">当前进度</view>
+        <view class="map-summary-value">{{progress.currentPointId}}</view>
+      </view>
+      <view class="map-summary-item">
+        <view class="map-summary-label">路线状态</view>
+        <view class="map-summary-value">顺序解锁</view>
+      </view>
+    </view>
+
+    <view class="legend">
+      <view class="legend-item">
+        <view class="legend-dot done"></view>
+        <text>已完成</text>
+      </view>
+      <view class="legend-item">
+        <view class="legend-dot current"></view>
+        <text>可进入</text>
+      </view>
+      <view class="legend-item">
+        <view class="legend-dot locked"></view>
+        <text>未解锁</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="map-board card">
+    <view class="map-board-glow map-board-glow-left"></view>
+    <view class="map-board-glow map-board-glow-right"></view>
+    <image class="map-image" src="/assets/map-bg.png" mode="aspectFill"></image>
+    <view class="grid-line grid-line-1"></view>
+    <view class="grid-line grid-line-2"></view>
+    <view class="grid-line grid-line-3"></view>
+    <view class="street-label street-label-1">老街主线</view>
+    <view class="street-label street-label-2">转角支线</view>
+    <view class="map-overlay-label">示意地图 / 点击点位进入剧情</view>
+    <block wx:for="{{points}}" wx:key="id">
+      <view
+        class="point point-{{item.status}}"
+        data-id="{{item.id}}"
+        bindtap="openPoint"
+        style="left: {{item.x}}%; top: {{item.y}}%;"
+      >
+        <view class="point-dot">{{index + 1}}</view>
+        <view class="point-name">{{item.shortTitle}}</view>
+      </view>
+    </block>
+  </view>
+
+  <view class="map-footer card">
+    <view class="map-footer-title">探索提示</view>
+    <view class="tips">橙色点位表示当前可进入，绿色表示已完成，灰色需要按顺序解锁。</view>
+    <button class="ghost-btn map-home-btn" hover-class="btn-hover" bindtap="goHome">返回首页</button>
+  </view>
+</view>

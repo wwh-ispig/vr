@@ -1,0 +1,109 @@
+page {
+  min-height: 100%;
+  background: #efe2cc;
+  color: #2b241c;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", STHeiti, "Microsoft Yahei", Tahoma, Simsun, sans-serif;
+}
+
+/* 全局的标题字体，用回楷体 */
+.title-font {
+  font-family: "STKaiti", "KaiTi", serif;
+}
+
+view,
+text,
+button,
+image {
+  box-sizing: border-box;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 32rpx;
+  background:
+    radial-gradient(circle at top left, rgba(255, 243, 218, 0.95) 0, rgba(255, 243, 218, 0) 32%),
+    radial-gradient(circle at right 20%, rgba(198, 122, 68, 0.16) 0, rgba(198, 122, 68, 0) 24%),
+    linear-gradient(180deg, #f3e6d1 0%, #ebdcc5 52%, #e7d7be 100%);
+}
+
+.card {
+  background: rgba(255, 250, 241, 0.92);
+  border-radius: 32rpx;
+  border: 2rpx solid rgba(118, 88, 58, 0.08);
+  box-shadow: 0 16rpx 36rpx rgba(83, 63, 34, 0.08);
+}
+
+.section-title {
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #2d241a;
+  font-family: "STKaiti", "KaiTi", serif;
+}
+
+.section-desc {
+  margin-top: 12rpx;
+  font-size: 26rpx;
+  line-height: 1.7;
+  color: #6f6254;
+}
+
+.primary-btn {
+  width: 100%;
+  height: 92rpx;
+  line-height: 92rpx;
+  border-radius: 999rpx;
+  background: linear-gradient(135deg, #d36f35 0%, #bc5328 100%);
+  color: #ffffff;
+  font-size: 30rpx;
+  font-weight: 600;
+  border: none;
+  box-shadow: 0 8rpx 20rpx rgba(175, 88, 34, 0.18);
+  transition: all 0.2s ease;
+}
+
+.secondary-btn {
+  width: 100%;
+  height: 92rpx;
+  line-height: 92rpx;
+  border-radius: 999rpx;
+  background: rgba(255, 248, 238, 0.92);
+  color: #5f4830;
+  font-size: 30rpx;
+  font-weight: 600;
+  border: 2rpx solid rgba(163, 118, 79, 0.22);
+  transition: all 0.2s ease;
+}
+
+.ghost-btn {
+  width: 100%;
+  height: 84rpx;
+  line-height: 84rpx;
+  border-radius: 999rpx;
+  background: rgba(255, 255, 255, 0.9);
+  color: #7c5a39;
+  font-size: 28rpx;
+  border: 2rpx solid #e8d8bf;
+  transition: all 0.2s ease;
+}
+
+/* 全局点击交互态 */
+.btn-hover {
+  opacity: 0.8 !important;
+  transform: scale(0.98) !important;
+}
+
+/* 全局呼吸光晕动画（针对页面背景光） */
+@keyframes breathe {
+  0% { transform: scale(1); opacity: 0.4; }
+  50% { transform: scale(1.05); opacity: 0.9; }
+  100% { transform: scale(1); opacity: 0.4; }
+}
+
+.tips {
+  font-size: 24rpx;
+  color: #8b7867;
+}
+
+button::after {
+  border: none;
+}

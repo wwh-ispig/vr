@@ -1,0 +1,81 @@
+<view class="page home-page">
+  <view class="hero-panel">
+    <view class="hero-blur hero-blur-left"></view>
+    <view class="hero-blur hero-blur-right"></view>
+    <view class="hero card">
+      <view class="hero-deco"></view>
+      <view class="hero-grid">
+        <view class="hero-copy">
+          <view class="hero-tag">STREET STORY TOUR</view>
+          <view class="hero-title">跟着小精灵，穿过街角与旧墙，把 8 个点位慢慢点亮</view>
+          <view class="hero-subtitle">先用最小可用版本跑通剧情导览，再把 AR、动效和更多沉浸体验一点点补上。</view>
+          <view class="hero-chips">
+            <view class="hero-chip">8 个剧情点位</view>
+            <view class="hero-chip">扫码直达</view>
+            <view class="hero-chip">本地存档</view>
+          </view>
+        </view>
+
+        <view class="hero-figure">
+          <view class="hero-halo"></view>
+          <image class="hero-elf" src="/assets/elf.png" mode="aspectFit"></image>
+          <view class="hero-note">
+            <view class="hero-note-title">今日导览搭档</view>
+            <view class="hero-note-text">巷仔灵会陪你一步步推进剧情，也为后续 AR 角色入口预留了位置。</view>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="action-group action-grid">
+    <button class="primary-btn" hover-class="btn-hover" bindtap="goStart">开始游览</button>
+    <button class="secondary-btn" hover-class="btn-hover" bindtap="goMap">查看地图</button>
+  </view>
+
+  <view class="progress-card card">
+    <view class="progress-top">
+      <view>
+        <view class="section-title">导览进度</view>
+        <view class="section-desc">当前可继续点位：{{currentPointTitle}}</view>
+      </view>
+      <view class="progress-badge">{{progress.percent}}%</view>
+    </view>
+    <view class="progress-track">
+      <view class="progress-fill" style="width: {{progress.percent}}%;"></view>
+    </view>
+    <view class="progress-meta">
+      <view class="progress-stat">
+        <view class="progress-stat-label">已完成</view>
+        <view class="progress-stat-value">{{progress.completedIds.length}} / 8</view>
+      </view>
+      <view class="progress-stat">
+        <view class="progress-stat-label">已解锁</view>
+        <view class="progress-stat-value">{{progress.unlockedIds.length}} 个</view>
+      </view>
+      <view class="progress-stat">
+        <view class="progress-stat-label">推荐动作</view>
+        <view class="progress-stat-value">继续探索</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="elf-card card">
+    <view class="elf-side">
+      <image class="elf-image" src="/assets/elf.png" mode="aspectFit"></image>
+      <view class="elf-stamp">角色档案</view>
+    </view>
+    <view class="elf-content">
+      <view class="section-title">小精灵介绍</view>
+      <view class="section-desc">巷仔灵不是冷冰冰的 NPC，更像街区里熟门熟路的老朋友。它会在每个点位用很短的剧情，帮你理解这条街为什么值得慢慢逛。</view>
+      <view class="elf-quote">“你不是来赶进度的，你是来把一条街重新看见的。”</view>
+      <view class="tips">TODO：后续这里可替换成动态角色卡、语音按钮或 AR 入口卡片。</view>
+    </view>
+  </view>
+
+  <view class="debug-card card">
+    <view class="debug-title">调试入口</view>
+    <view class="tips">开发阶段可一键清空本地进度，方便反复测试扫码、解锁和剧情流程。</view>
+    <button class="ghost-btn debug-btn" hover-class="btn-hover" bindtap="resetLocalProgress">重置本地进度</button>
+  </view>
+</view>

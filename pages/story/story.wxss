@@ -1,0 +1,84 @@
+.story-header {
+  padding: 28rpx;
+}
+
+.story-topline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.story-badge {
+  padding: 10rpx 18rpx;
+  border-radius: 999rpx;
+  background: #efe3d3;
+  color: #8b5d35;
+  font-size: 24rpx;
+}
+
+.story-progress {
+  font-size: 24rpx;
+  color: #7c6b59;
+}
+
+.story-title {
+  margin-top: 18rpx;
+  font-size: 42rpx;
+  line-height: 1.45;
+  font-weight: 700;
+  color: #2d241a;
+  font-family: "STKaiti", "KaiTi", serif;
+}
+
+.story-step {
+  margin-top: 14rpx;
+  font-size: 24rpx;
+  color: #8b7867;
+}
+
+.elf-panel {
+  margin-top: 24rpx;
+  padding: 28rpx;
+  text-align: center;
+}
+
+.elf-image {
+  width: 220rpx;
+  height: 220rpx;
+  border-radius: 28rpx;
+  background: #f4e8d6;
+}
+
+.elf-name {
+  margin-top: 16rpx;
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #2d241a;
+}
+
+.elf-note {
+  margin-top: 12rpx;
+  font-size: 24rpx;
+  line-height: 1.7;
+  color: #7c6b59;
+}
+
+.story-panel {
+  margin-top: 24rpx;
+  padding: 28rpx;
+}
+
+.story-text {
+  margin-top: 20rpx;
+  font-size: 30rpx;
+  line-height: 1.9;
+  color: #3d3126;
+}
+
+.action-group {
+  margin-top: 28rpx;
+}
+
+.action-group button + button {
+  margin-top: 18rpx;
+}
